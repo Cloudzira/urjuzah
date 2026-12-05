@@ -1,0 +1,24 @@
+# Urjuzah Mi’iyyah Anak — v1.1.0
+
+Web app hafalan 100 bait sirah Nabi ﷺ (Al-Urjuzah al-Mi’iyyah) untuk anak-anak:
+terjemah Indonesia, teks Latin, 10 level, kuis, hadiah, sertifikat, profil anak, dan PWA (bisa offline).
+
+## Isi folder
+- index.html — aplikasi (satu file)
+- manifest.webmanifest, sw.js — PWA & offline
+- icon.svg, icon-192.png, icon-512.png, apple-touch-icon.png — ikon
+- og-image.png — gambar pratinjau saat tautan dibagikan
+
+## Deploy (Cloudflare Pages)
+1. Unggah semua file di folder ini ke satu proyek (tanpa build command).
+2. Di index.html, ubah og:image menjadi alamat lengkap, mis. https://domain-anda/og-image.png
+3. Saat mengubah isi app, ubah nama cache `C` di sw.js (mis. um-v1.0.1) agar pengguna mendapat versi terbaru.
+
+## Catatan
+- Terjemah dan teks fakta/akhlak disusun oleh asisten AI; mohon ditinjau ustadz sebelum dipakai luas.
+- Teks Latin (transliterasi) dibuat otomatis dari teks Arab berharakat; mohon ditinjau sebelum dipakai luas.
+- Progres tersimpan di browser (localStorage) per profil.
+
+## Riwayat versi
+- v1.1.0 — teks Latin per bait (bisa disembunyikan), footer Kurniapedia.
+- v1.0.0 — rilis pertama: 100 bait + terjemah, 10 level, kuis, hadiah, sertifikat, profil, PWA.
