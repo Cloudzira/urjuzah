@@ -1,4 +1,4 @@
-# Urjuzah Mi’iyyah Anak — v1.1.0
+# Urjuzah Mi’iyyah Anak — v1.1.1
 
 Web app hafalan 100 bait sirah Nabi ﷺ (Al-Urjuzah al-Mi’iyyah) untuk anak-anak:
 terjemah Indonesia, teks Latin, 10 level, kuis, hadiah, sertifikat, profil anak, dan PWA (bisa offline).
@@ -20,5 +20,6 @@ terjemah Indonesia, teks Latin, 10 level, kuis, hadiah, sertifikat, profil anak,
 - Progres tersimpan di browser (localStorage) per profil.
 
 ## Riwayat versi
+- v1.1.1 — footer dengan pembatas, hanya tampil di tab Profil, tautan tanpa garis bawah.
 - v1.1.0 — teks Latin per bait (bisa disembunyikan), footer Kurniapedia.
 - v1.0.0 — rilis pertama: 100 bait + terjemah, 10 level, kuis, hadiah, sertifikat, profil, PWA.
