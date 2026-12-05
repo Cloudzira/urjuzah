@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Urjuzah Mi’iyyah Anak — Hafalan Sirah Nabi ﷺ</title>
+<meta name="description" content="Belajar dan menghafal Urjuzah Mi’iyyah, 100 bait sirah Nabi Muhammad ﷺ, lengkap dengan terjemah Indonesia, level, kuis, dan hadiah untuk anak-anak.">
+<meta name="theme-color" content="#3bb273">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Urjuzah Mi’iyyah Anak">
+<meta property="og:description" content="Hafalan 100 bait sirah Nabi ﷺ dengan terjemah, level, kuis, dan hadiah.">
+<meta property="og:image" content="/og-image.png">
+<meta name="twitter:card" content="summary">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e8f6ff;--cd:#fff;--tx:#2b2d42;--mu:#5f6b7d;--ln:#cfe6f5;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12203a;--cd:#1e2f52;--tx:#f1f5f9;--mu:#a9b6cc;--ln:#2f4472;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12203a;--cd:#1e2f52;--tx:#f1f5f9;--mu:#a9b6cc;--ln:#2f4472;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);background:var(--bg);height:100%}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:500 16px/1.5 Fredoka,system-ui,sans-serif;min-height:100%}
+.w{max-width:720px;margin:0 auto;padding:16px 16px 40px}
+.hero{text-align:center;padding:8px 0 4px}.mas{font-size:44px}
+h1{margin:4px 0;font-size:30px;font-weight:600}h2{font-size:22px;margin:12px 0 4px}h3{margin:18px 0 8px}
+.mu{color:var(--mu);margin:0 0 8px}
+.st{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:10px 0}
+.chip{background:var(--cd);border:2px solid var(--ln);border-radius:99px;padding:4px 14px;font-weight:600}
+.bar{height:14px;background:var(--ln);border-radius:9px;overflow:hidden;margin:6px 0 14px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#3bb273,#ffc93c);border-radius:9px;transition:width .4s}
+.btn{display:block;width:100%;margin:8px 0;padding:12px 16px;border:0;border-radius:18px;background:var(--cd);color:var(--tx);font:600 17px Fredoka,sans-serif;box-shadow:0 4px 0 var(--ln);cursor:pointer}
+.btn.y{background:#ffc93c;color:#2b2d42;box-shadow:0 4px 0 #d9a400}
+.btn.g2{background:#3bb273;color:#fff;box-shadow:0 4px 0 #278a57}
+.btn:disabled{opacity:.4;cursor:default}.btn:active{transform:translateY(3px);box-shadow:none}
+.ro{display:flex;gap:8px}.ro .btn{flex:1}
+.bk{background:none;border:0;color:var(--mu);font:600 16px Fredoka,sans-serif;padding:6px 0;cursor:pointer}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:8px}
+.lv{background:var(--cd);border:3px solid var(--c);border-radius:24px;padding:12px 10px;text-align:center;color:var(--tx);font:inherit;cursor:pointer;display:flex;flex-direction:column;gap:2px;box-shadow:0 5px 0 var(--c)}
+.lv:disabled{filter:grayscale(1);opacity:.55;cursor:default}
+.lv b{font-size:34px}.lv small{color:var(--mu)}.lv em{font-style:normal;font-size:13px;color:var(--mu)}
+.card{background:var(--cd);border:3px solid var(--ln);border-radius:26px;padding:18px;margin:10px 0;text-align:center}
+.no{color:var(--mu);font-size:14px;margin-bottom:6px}
+.ar{font:400 30px/2.1 Amiri,"Traditional Arabic",serif;direction:rtl}
+.ar span{display:inline-block;cursor:pointer;transition:filter .2s}
+.ar span.hid{filter:blur(9px)}
+.tr{font-size:18px;margin-top:8px;padding-top:10px;border-top:2px dashed var(--ln)}
+.row{display:flex;align-items:center;gap:10px;width:100%;background:var(--cd);border:2px solid var(--ln);border-radius:16px;padding:8px 12px;margin:6px 0;color:var(--tx);font:inherit;cursor:pointer;text-align:start}
+.n{background:#ff8a00;color:#fff;border-radius:50%;min-width:32px;height:32px;display:grid;place-items:center;font-weight:600;font-size:14px}
+.ar2{font:400 22px/1.9 Amiri,serif;direction:rtl;flex:1;text-align:center}
+.opt{display:block;width:100%;margin:8px 0;background:var(--cd);border:3px solid var(--ln);border-radius:18px;padding:6px 10px;color:var(--tx);cursor:pointer}
+.opt.ok{border-color:#3bb273;background:#3bb27322}.opt.no2{border-color:#e5484d;background:#e5484d22}
+.fb{text-align:center;font-weight:600;font-size:18px;margin:8px 0}
+.ct{text-align:center}.big{font-size:70px}.stars{font-size:38px}.gift{background:#ffc93c;color:#2b2d42;border-radius:14px;padding:8px}
+.bd{display:grid;grid-template-columns:repeat(auto-fill,minmax(90px,1fr));gap:8px}
+.b{background:var(--cd);border:2px solid var(--ln);border-radius:16px;text-align:center;padding:8px 4px;filter:grayscale(1);opacity:.5}
+.b.on,.rw.on{filter:none;opacity:1;border-color:#ffc93c}
+.b b{font-size:30px;display:block}.b small{font-size:12px}
+.rw{display:flex;gap:12px;align-items:center;background:var(--cd);border:2px solid var(--ln);border-radius:16px;padding:10px 14px;margin:6px 0;opacity:.6}
+.rw b{font-size:34px}
+.ft{text-align:center;color:var(--mu);font-size:12px;margin-top:20px}
+.cert{border:6px double #ffc93c;border-radius:22px;text-align:center;padding:24px 16px;background:var(--cd);margin:12px 0}
+.cert input,label input{width:100%;padding:10px;border-radius:12px;border:2px solid var(--ln);font:600 17px Fredoka,sans-serif;background:var(--cd);color:var(--tx)}
+@media print{.np{display:none!important}}
+label{display:block;margin:10px 0}
+.lg{width:88px;height:88px;border-radius:24px;box-shadow:0 5px 0 var(--ln)}
+.ban{font-size:38px;text-align:center;padding:16px;border-radius:24px;background:linear-gradient(135deg,var(--c),#ffffffaa);letter-spacing:8px;margin:6px 0}
+.fk{background:var(--cd);border:2px dashed var(--c,var(--ln));border-radius:16px;padding:10px 14px;margin:8px 0}
+.mc{font-size:46px;line-height:1.2}.pop .mc{animation:hop .6s}
+@keyframes hop{30%{transform:translateY(-14px) rotate(-6deg)}60%{transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.pop .mc{animation:none}}
+button:focus-visible{outline:3px solid #ff8a00;outline-offset:2px}
+</style></head><body><div id="app"></div>
+<script>
+const D=[
+["اَلْحَمْدُ للهِ الْقَدِيرِ الْبَارِي","ثُمَّ صَلَاتُهُ عَلَى الْمُخْتَارِ","Segala puji bagi Allah Yang Maha Kuasa lagi Maha Pencipta, kemudian shalawat atas Sang Terpilih (Nabi ﷺ)."],
+["وَبَعْدُ هَاكَ سِيرَةَ الرَّسُولِ","مَنْظُومَةً مُوجَزَةَ الْفُصُولِ","Amma ba’du, terimalah kisah perjalanan hidup Rasul dalam bentuk syair yang ringkas bab-babnya."],
+["مَوْلِدُهُ فِي عَاشِرِ الْفَضِيلِ","رَبِيعٍ الأَوَّلِ عَامَ الْفِيلِ","Beliau lahir pada tanggal sepuluh bulan yang mulia, Rabi’ul Awwal, di Tahun Gajah."],
+["لَكِنَّمَا الْمَشْهُورُ ثَانِي عَشْرِهِ","فِي يَوْمِ الِاثْنَيْنِ طُلُوعَ فَجْرِهِ","Namun yang masyhur adalah tanggal dua belas, pada hari Senin saat fajar terbit."],
+["وَوَافَقَ الْعِشْرِينَ مِنْ نَيْسَانَا","وَقَبْلَهُ حَيْنُ أَبِيهِ حَانَا","Bertepatan dengan tanggal 20 April, dan sebelum itu telah tiba wafatnya sang ayah."],
+["وَبَعْدَ عَامَيْنِ غَدَا فَطِيمَا","جَاءَتْ بِهِ مُرْضِعُهُ سَلِيمَا","Setelah dua tahun beliau disapih, lalu ibu susunya membawanya dalam keadaan sehat."],
+["حَلِيمَةٌ لِأُمِّهِ وَعَادَتْ","بِهِ لِأَهْلِهَا كَمَا أَرَادَتْ","Halimah membawanya kepada ibunya, lalu kembali bersamanya ke keluarganya sesuai keinginannya."],
+["فَبَعْدَ شَهْرَيْنِ انْشِقَاقُ بَطْنِهِ","وَقِيلَ بَعْدَ أَرْبَعٍ مِنْ سِنِّهِ","Dua bulan kemudian dada beliau dibelah; ada yang mengatakan setelah usia empat tahun."],
+["وَبَعْدَ سِتٍّ مَعَ شَهْرٍ جَاءِ","وَفَاةُ أُمِّهِ عَلَى الْأَبْوَاءِ","Setelah enam tahun lebih satu bulan, ibunya wafat di daerah Abwa’."],
+["وَجَدُّهُ لِلْأَبِ عَبْدُ الْمُطَّلِبْ","بَعْدَ ثَمَانٍ مَاتَ مِنْ غَيْرِ كَذِبْ","Kakeknya dari pihak ayah, Abdul Muththalib, wafat pada usia delapan tahun beliau, tanpa dusta."],
+["ثُمَّ أَبُو طَالِبٍ الْعَمُّ كَفَلْ","خِدْمَتَهُ ثُمَّ إِلَى الشَّامِ رَحَلْ","Lalu pamannya, Abu Thalib, mengasuhnya, kemudian beliau berangkat ke negeri Syam."],
+["وَذَاكَ بَعْدَ عَامِهِ الثَّانِي عَشَرْ","وَكَانَ مِنْ أَمْرِ بَحِيرَا مَا اشْتَهَرْ","Itu terjadi setelah usia dua belas tahun, dan terkenallah kisah (pendeta) Buhaira."],
+["وَسَارَ نَحْوَ الشَّامِ أَشْرَفُ الْوَرَى","فِي عَامِ خَمْسَةٍ وَعِشْرِينَ اذْكُرَا","Manusia termulia berangkat lagi ke Syam pada usia dua puluh lima tahun, ingatlah."],
+["لِأُمِّنَا خَدِيجَةٍ مُتَّجِرَا","وَعَادَ فِيهِ رَابِحًا مُسْتَبْشِرَا","Beliau berdagang untuk ibu kita Khadijah, lalu pulang membawa untung dan penuh kegembiraan."],
+["فَكَانَ فِيهِ عَقْدُهُ عَلَيْهَا","وَبَعْدَهُ إِفْضَاؤُهُ إِلَيْهَا","Pada saat itu terjadilah akad nikah beliau dengannya, dan setelahnya beliau hidup bersamanya."],
+["وَوِلْدُهُ مِنْهَا خَلَا إِبْرَاهِيمْ","فَالْأَوَّلُ الْقَاسِمُ حَازَ التَّكْرِيمْ","Anak-anak beliau dari Khadijah, selain Ibrahim; yang pertama adalah Al-Qasim yang meraih kemuliaan."],
+["وَزَيْنَبٌ رُقَيَّةٌ وَفَاطِمَةْ","وَأُمُّ كُلْثُومٍ لَهُنَّ خَاتِمَةْ","Lalu Zainab, Ruqayyah, Fathimah, dan Ummu Kultsum sebagai yang terakhir di antara mereka."],
+["وَالطَّاهِرُ الطَّيِّبُ عَبْدُ اللهِ","وَقِيلَ كُلُّ اسْمٍ لِفَرْدٍ زَاهِي","Ath-Thahir dan Ath-Thayyib adalah Abdullah; ada pula yang mengatakan tiap nama itu untuk anak yang berbeda."],
+["وَالْكُلُّ فِي حَيَاتِهِ ذَاقُوا الْحِمَامْ","وَبَعْدَهُ فَاطِمَةٌ بِنِصْفِ عَامْ","Semuanya wafat semasa hidup beliau, kecuali Fathimah yang wafat setengah tahun setelah beliau."],
+["وَبَعْدَ خَمْسٍ وَثَلَاثِينَ حَضَرْ","بُنْيَانَ بَيْتِ اللهِ لَمَّا أَنْ دَثَرْ","Setelah usia tiga puluh lima tahun, beliau menyaksikan pembangunan Ka’bah ketika bangunannya rusak."],
+["وَحَكَّمُوهُ وَرَضُوا بِمَا حَكَمْ","فِي وَضْعِ ذَاكَ الْحَجَرِ الْأَسْوَدِ ثَمْ","Mereka menjadikan beliau hakim dan ridha dengan keputusannya dalam meletakkan Hajar Aswad di tempatnya."],
+["وَبَعْدَ عَامِ أَرْبَعِينَ أُرْسِلَا","فِي يَوْمِ الِاثْنَيْنِ يَقِينًا فَانْقُلَا","Setelah usia empat puluh tahun beliau diutus, pada hari Senin, pasti; riwayatkanlah."],
+["فِي رَمَضَانَ أَوْ رَبِيعِ الْأَوَّلِ","وَسُورَةُ اقْرَأْ أَوَّلُ الْمُنَزَّلِ","Di bulan Ramadhan (ada yang berkata Rabi’ul Awwal), dan surah Iqra’ adalah wahyu yang pertama turun."],
+["ثُمَّ الْوُضُوءَ وَالصَّلَاةَ عَلَّمَهْ","جِبْرِيلُ وَهْيَ رَكْعَتَانِ مُحْكَمَةْ","Kemudian Jibril mengajarkan wudhu dan shalat, yaitu dua rakaat yang ditetapkan."],
+["ثُمَّ مَضَتْ عِشْرُونَ يَوْمًا كَامِلَةْ","فَرَمَتِ الْجِنَّ نُجُومٌ هَائِلَةْ","Lalu berlalu dua puluh hari penuh, maka bintang-bintang besar melempari para jin."],
+["ثُمَّ دَعَا فِي أَرْبَعِ الْأَعْوَامِ","بِالْأَمْرِ جَهْرَةً إِلَى الْإِسْلَامِ","Kemudian pada tahun keempat, beliau berdakwah terang-terangan kepada Islam atas perintah Allah."],
+["وَأَرْبَعٌ مِنَ النِّسَا وَاثْنَا عَشَرْ","مِنَ الرِّجَالِ الصَّحْبِ كُلٌّ قَدْ هَجَرْ","Empat wanita dan dua belas laki-laki dari para sahabat, semuanya berhijrah"],
+["إِلَى بِلَادِ الْحُبْشِ فِي خَامِسِ عَامْ","وَفِيهِ عَادُوا ثُمَّ عَادُوا لَا مَلَامْ","ke negeri Habasyah pada tahun kelima; di tahun itu mereka pulang lalu kembali lagi, tanpa celaan."],
+["ثَلَاثَةٌ هُمْ وَثَمَانُونَ رَجُلْ","وَمَعَهُمْ جَمَاعَةٌ حَتَّى كَمُلْ","(Hijrah kedua) berjumlah delapan puluh tiga laki-laki, bersama sekelompok lainnya hingga lengkap."],
+["وَهُنَّ عَشْرٌ وَثَمَانٍ ثُمَّ قَدْ","أَسْلَمَ فِي السَّادِسِ حَمْزَةُ الْأَسَدْ","Perempuannya delapan belas orang; lalu pada tahun keenam, Hamzah sang singa masuk Islam."],
+["وَبَعْدَ تِسْعٍ مِنْ سِنِي رِسَالَتِهْ","مَاتَ أَبُو طَالِبٍ ذُو كَفَالَتِهْ","Setelah sembilan tahun masa kerasulan, wafatlah Abu Thalib yang telah mengasuh beliau."],
+["وَبَعْدَهُ خَدِيجَةُ تُوُفِّيَتْ","مِنْ بَعْدِ أَيَّامٍ ثَلَاثَةٍ مَضَتْ","Setelahnya Khadijah pun wafat, setelah berlalu tiga hari."],
+["وَبَعْدَ خَمْسِينَ وَرُبْعٍ أَسْلَمَا","جِنُّ نَصِيبِينَ وَعَادُوا فَاعْلَمَا","Setelah usia lima puluh tahun lebih tiga bulan, jin Nashibin masuk Islam lalu kembali; ketahuilah."],
+["ثُمَّ عَلَى سَوْدَةَ أَمْضَى عَقْدَهُ","فِي رَمَضَانَ ثُمَّ كَانَ بَعْدَهُ","Lalu beliau menyempurnakan akad dengan Saudah di bulan Ramadhan, kemudian setelahnya terjadi"],
+["عَقْدُ ابْنَةِ الصِّدِّيقِ فِي شَوَّالِ","وَبَعْدَ خَمْسِينَ وَعَامٍ تَالِ","akad dengan putri Ash-Shiddiq (Aisyah) di bulan Syawal, setelah usia lima puluh satu tahun."],
+["أُسْرِيَ بِهِ وَالصَّلَوَاتُ فُرِضَتْ","خَمْسًا بِخَمْسِينَ كَمَا قَدْ حُفِظَتْ","Beliau di-Isra’-kan, dan shalat diwajibkan: lima waktu sebagai ganti lima puluh, sebagaimana yang terjaga."],
+["وَالْبَيْعَةُ الْأُولَى مَعَ اثْنَيْ عَشَرَا","مِنْ أَهْلِ طَيْبَةَ كَمَا قَدْ ذُكِرَا","Baiat yang pertama (Aqabah) bersama dua belas orang dari penduduk Thaybah (Madinah), seperti yang telah disebutkan."],
+["وَبَعْدَ ثِنْتَيْنِ وَخَمْسِينَ أَتَى","سَبْعُونَ فِي الْمَوْسِمِ هَذَا ثَبَتَا","Setelah usia lima puluh dua tahun, datang tujuh puluh orang pada musim haji; ini sudah pasti."],
+["مِنْ طَيْبَةٍ فَبَايَعُوا ثُمَّ هَجَرْ","مَكَّةَ يَوْمَ اثْنَيْنِ مِنْ شَهْرِ صَفَرْ","Dari Madinah mereka berbaiat, lalu beliau berhijrah meninggalkan Makkah pada hari Senin di bulan Shafar."],
+["فَجَاءَ طَيْبَةَ الرِّضَا يَقِينَا","إِذْ كَمَّلَ الثَّلَاثَ وَالْخَمْسِينَا","Maka beliau tiba di Madinah, pasti, ketika genap berusia lima puluh tiga tahun,"],
+["فِي يَوْمِ الِاثْنَيْنِ وَدَامَ فِيهَا","عَشْرَ سِنِينَ كَمَلَتْ نَحْكِيهَا","pada hari Senin, dan beliau menetap di sana sepuluh tahun penuh, yang akan kami kisahkan."],
+["أَكْمَلَ فِي الْأُولَى صَلَاةَ الْحَضَرِ","مِنْ بَعْدِ مَا جَمَّعَ فَاسْمَعْ خُبْرِي","Pada tahun pertama beliau menyempurnakan shalat saat mukim (empat rakaat), setelah mendirikan Jumat; dengarkan kabarku."],
+["ثُمَّ بَنَى الْمَسْجِدَ فِي قُبَاءِ","وَمَسْجِدَ الْمَدِينَةِ الْغَرَّاءِ","Lalu beliau membangun masjid di Quba’ dan Masjid Madinah yang bercahaya."],
+["ثُمَّ بَنَى مِنْ حَوْلِهِ مَسَاكِنَهْ","ثُمَّ أَتَى مِنْ بَعْدُ فِي هَذِي السَّنَةْ","Kemudian beliau membangun rumah-rumah di sekitarnya, lalu pada tahun ini datanglah"],
+["أَقَلُّ مِنْ نِصْفِ الَّذِينَ سَافَرُوا","إِلَى بِلَادِ الْحُبْشِ حِينَ هَاجَرُوا","kurang dari separuh orang-orang yang dahulu berhijrah ke negeri Habasyah."],
+["وَفِيهِ آخَى أَشْرَفُ الْأَخْيَارِ","بَيْنَ الْمُهَاجِرِينَ وَالْأَنْصَارِ","Pada tahun itu manusia termulia mempersaudarakan antara kaum Muhajirin dan Anshar."],
+["ثُمَّ بَنَى بِابْنَةِ خَيْرِ صَحْبِهِ","وَشَرَعَ الْأَذَانَ فَاقْتَدِ بِهِ","Lalu beliau berumah tangga dengan putri sahabat terbaiknya (Aisyah) dan mensyariatkan adzan; maka teladanilah."],
+["وَغَزْوَةُ الْأَبْوَاءِ بَعْدُ فِي صَفَرْ","هَذَا وَفِي الثَّانِيَةِ الْغَزْوُ اشْتَهَرْ","Perang Abwa’ terjadi setelahnya di bulan Shafar; dan pada tahun kedua banyaklah peperangan terkenal,"],
+["إِلَى بُوَاطَ ثُمَّ بَدْرٍ وَوَجَبْ","تَحَوُّلُ الْقِبْلَةِ فِي نِصْفِ رَجَبْ","menuju Buwath lalu Badar; dan wajib berpindah kiblat pada pertengahan bulan Rajab."],
+["مِنْ بَعْدِ ذَا الْعُشَيْرُ يَا إِخْوَانِي","وَفَرْضُ شَهْرِ الصَّوْمِ فِي شَعْبَانِ","Setelah itu perang Al-Usyairah, wahai saudara-saudaraku; dan puasa Ramadhan diwajibkan di bulan Sya’ban."],
+["وَالْغَزْوَةُ الْكُبْرَى الَّتِي بِبَدْرِ","فِي الصَّوْمِ فِي سَابِعَ عَشْرِ الشَّهْرِ","Perang besar yang terjadi di Badar, pada bulan puasa tanggal tujuh belas."],
+["وَوَجَبَتْ فِيهِ زَكَاةُ الْفِطْرِ","مِنْ بَعْدِ بَدْرٍ بِلَيَالٍ عَشْرِ","Pada bulan itu zakat fitrah diwajibkan, sepuluh malam setelah Badar."],
+["وَفِي زَكَاةِ الْمَالِ خُلْفٌ فَادْرِ","وَمَاتَتِ ابْنَةُ النَّبِيِّ الْبَرِّ","Tentang (waktu wajib) zakat harta ada perbedaan pendapat, ketahuilah; dan wafatlah putri Nabi yang berbakti,"],
+["رُقَيَّةٌ قَبْلَ رُجُوعِ السَّفْرِ","زَوْجَةُ عُثْمَانَ وَعُرْسُ الطُّهْرِ","yaitu Ruqayyah, istri Utsman, sebelum pasukan pulang; dan pesta pernikahan yang suci"],
+["فَاطِمَةٍ عَلَى عَلِيِّ الْقَدْرِ","وَأَسْلَمَ الْعَبَّاسُ بَعْدَ الْأَسْرِ","Fathimah dengan Ali yang mulia; dan Abbas masuk Islam setelah ditawan."],
+["وَقَيْنُقَاعٍ غَزْوُهُمْ فِي الْإِثْرِ","بَعْدَ ضَحَاءِ يَوْمِ عِيدِ النَّحْرِ","Perang melawan Bani Qainuqa’ menyusul setelah itu, sesudah waktu dhuha hari Idul Adha."],
+["وَغَزْوَةُ السَّوِيقِ ثُمَّ قَرْقَرَةْ","وَالْغَزْوُ فِي الثَّالِثَةِ الْمُشْتَهِرَةْ","Perang Sawiq lalu Qarqarah; dan peperangan pada tahun ketiga yang terkenal,"],
+["فِي غَطَفَانَ وَبَنِي سُلَيْمِ","وَأُمُّ كُلْثُومٍ ابْنَةُ الْكَرِيمِ","melawan Ghathafan dan Bani Sulaim; dan Ummu Kultsum, putri Nabi yang mulia,"],
+["زَوَّجَ عُثْمَانَ بِهَا وَخَصَّهْ","ثُمَّ تَزَوَّجَ النَّبِيُّ حَفْصَةْ","dinikahkan dengan Utsman sebagai kekhususan baginya; kemudian Nabi menikahi Hafshah,"],
+["وَزَيْنَبًا ثُمَّ غَزَا إِلَى أُحُدْ","فِي شَهْرِ شَوَّالٍ وَحَمْرَاءِ الْأَسَدْ","dan Zainab; lalu beliau berperang ke Uhud di bulan Syawal, dan (setelahnya) Hamra’ul Asad."],
+["فَالْخَمْرُ حُرِّمَتْ يَقِينًا فَاسْمَعَنْ","هَذَا وَفِيهَا وُلِدَ السِّبْطُ الْحَسَنْ","Khamr diharamkan, pasti, maka dengarlah; dan pada tahun itu lahir cucu beliau, Al-Hasan."],
+["وَكَانَ فِي الرَّابِعَةِ الْغَزْوُ إِلَى","بَنِي النَّضِيرِ فِي رَبِيعٍ أَوَّلَا","Pada tahun keempat terjadi perang melawan Bani Nadhir, di bulan Rabi’ul Awwal."],
+["وَبَعْدُ مَوْتُ زَيْنَبَ الْمُقَدَّمَةْ","وَبَعْدَهُ نِكَاحُ أُمِّ سَلَمَةْ","Setelah itu wafatlah Zainab (binti Khuzaimah) yang lebih dahulu, dan setelahnya beliau menikahi Ummu Salamah."],
+["وَبِنْتِ جَحْشٍ ثُمَّ بَدْرِ الْمَوْعِدِ","وَبَعْدَهَا الْأَحْزَابُ فَاسْمَعْ وَاعْدُدِ","Dan putri Jahsy (Zainab); lalu Badar Mau’id; setelahnya perang Ahzab, dengarkan dan hitunglah."],
+["ثُمَّ بَنِي قُرَيْظَةٍ وَفِيهِمَا","خُلْفٌ وَفِي ذَاتِ الرِّقَاعِ عُلِمَا","Lalu (perang) Bani Quraizhah, yang tentang waktunya ada perbedaan; dan Dzatur Riqa’ yang sudah dikenal,"],
+["كَيْفَ صَلَاةُ الْخَوْفِ وَالْقَصْرُ نُمِي","وَآيَةُ الْحِجَابِ وَالتَّيَمُّمِ","(diajarkan) tata cara shalat khauf, dan shalat qashar disebutkan; juga ayat hijab dan tayammum."],
+["قِيلَ وَرَجْمُهُ الْيَهُودِيَّيْنِ","وَمَوْلِدُ السِّبْطِ الرِّضَا الْحُسَيْنِ","Dikatakan pula: beliau merajam dua orang Yahudi, dan lahirlah cucu beliau yang diridhai, Al-Husain."],
+["وَكَانَ فِي الْخَامِسَةِ اسْمَعْ وَثِقِ","الْإِفْكُ فِي غَزْوِ بَنِي الْمُصْطَلِقِ","Pada tahun kelima, dengarkan dan percayalah: terjadi peristiwa Ifk (fitnah) saat perang Bani Mushthaliq."],
+["وَدُومَةُ الْجَنْدَلِ قِيلَ وَحَصَلْ","عَقْدُ ابْنَةِ الْحَارِثِ بَعْدُ وَاتَّصَلْ","Dumatul Jandal pun terjadi, kata sebagian; lalu terjadi akad dengan putri Al-Harits (Juwairiyah)."],
+["وَعَقْدُ رَيْحَانَةَ فِي ذِي الْخَامِسَةْ","ثُمَّ بَنُو لِحْيَانَ بَدْءُ السَّادِسَةْ","Akad dengan Raihanah terjadi pada tahun kelima itu; lalu (perang) Bani Lihyan di awal tahun keenam."],
+["وَبَعْدَهُ اسْتِسْقَاؤُهُ وَذُو قَرَدْ","وَصُدَّ عَنْ عُمْرَتِهِ لَمَّا قَصَدْ","Setelahnya beliau shalat istisqa’ (minta hujan), lalu Dzu Qarad; dan beliau dihalangi dari umrahnya ketika hendak ke Makkah."],
+["وَبَيْعَةُ الرِّضْوَانِ أُولَى وَبَنَى","فِيهَا بِرَيْحَانَةَ هَذَا بَيِّنَا","Baiat Ridhwan terjadi lebih dahulu, dan pada tahun itu beliau berumah tangga dengan Raihanah; ini jelas."],
+["وَفُرِضَ الْحَجُّ بِخُلْفٍ فَاسْمَعَهْ","وَكَانَ فَتْحُ خَيْبَرٍ فِي السَّابِعَةْ","Haji diwajibkan (ada perbedaan tahunnya), dengarlah; dan penaklukan Khaibar terjadi pada tahun ketujuh."],
+["وَحَظْرُ لَحْمِ الْحُمُرِ الْأَهْلِيَّةْ","فِيهَا وَمُتْعَةِ النِّسَا الرَّدِيَّةْ","Pada tahun itu diharamkan daging keledai jinak dan juga nikah mut’ah yang buruk."],
+["ثُمَّ عَلَى أُمِّ حَبِيبَةَ عَقَدْ","وَمَهْرَهَا عَنْهُ النَّجَاشِيُّ نَقَدْ","Kemudian beliau berakad dengan Ummu Habibah, dan maharnya dibayarkan oleh An-Najasyi atas nama beliau."],
+["وَسُمَّ فِي شَاةٍ بِهَا هَدِيَّةْ","ثُمَّ اصْطَفَى صَفِيَّةً صَفِيَّةْ","Beliau diracun lewat daging kambing hadiah; lalu beliau memilih Shafiyyah (sebagai istri)."],
+["ثُمَّ أَتَتْ وَمَنْ بَقِي مُهَاجِرَا","وَعَقْدُ مَيْمُونَةَ كَانَ الآخِرَا","Lalu datanglah mereka yang masih tinggal berhijrah (di Habasyah); dan akad dengan Maimunah menjadi yang terakhir."],
+["وَقَبْلُ إِسْلَامُ أَبِي هُرَيْرَةْ","وَبَعْدُ عُمْرَةُ الْقَضَا الشَّهِيرَةْ","Sebelumnya Abu Hurairah masuk Islam; dan setelahnya terjadi umrah Qadha yang termasyhur."],
+["وَالرُّسْلَ فِي مُحَرَّمِ الْمُحَرَّمِ","أَرْسَلَهُمْ إِلَى الْمُلُوكِ فَاعْلَمِ","Para utusan di bulan Muharram; beliau mengutus mereka kepada para raja, ketahuilah."],
+["وَأُهْدِيَتْ مَارِيَةُ الْقِبْطِيَّةْ","فِيهِ وَفِي الثَّامِنَةِ السَّرِيَّةْ","Maria Al-Qibthiyyah dihadiahkan pada bulan itu; dan di tahun kedelapan pasukan"],
+["لِمُؤْتَةٍ سَارَتْ وَفِي الصِّيَامِ","قَدْ كَانَ فَتْحُ الْبَلَدِ الْحَرَامِ","berangkat ke Mu’tah; dan di bulan puasa terjadilah penaklukan negeri yang suci (Makkah)."],
+["وَبَعْدَهُ قَدْ أَوْرَدُوا مَا كَانَ فِي","يَوْمِ حُنَيْنٍ ثُمَّ يَوْمِ الطَّائِفِ","Setelah itu para ahli sejarah menyebutkan apa yang terjadi pada hari Hunain, kemudian hari Thaif."],
+["وَبَعْدُ فِي ذِي الْقَعْدَةِ اعْتِمَارُهُ","مِنَ الْجِعِرَّانَةِ وَاسْتِقْرَارُهُ","Lalu di bulan Dzulqa’dah beliau berumrah dari Ji’ranah, dan setelahnya menetap (di Madinah)."],
+["وَبِنْتُهُ زَيْنَبُ مَاتَتْ ثُمَّا","مَوْلِدُ إِبْرَاهِيمَ فِيهَا حَتْمَا","Putri beliau, Zainab, wafat; kemudian lahir Ibrahim pada tahun itu, pasti."],
+["وَوَهَبَتْ نَوْبَتَهَا لِعَائِشَةْ","سَوْدَةُ مَا دَامَتْ زَمَانًا عَائِشَةْ","Saudah menghibahkan gilirannya kepada Aisyah selama ia hidup."],
+["وَعُمِلَ الْمِنْبَرُ غَيْرَ مُخْتَفِ","وَحَجَّ عَتَّابٌ بِأَهْلِ الْمَوْقِفِ","Mimbar dibuat, hal ini tidak tersembunyi; dan ‘Attab memimpin haji orang-orang yang wukuf di Arafah."],
+["ثُمَّ تَبُوكَ قَدْ غَزَا فِي التَّاسِعَةْ","وَهَدَّ مَسْجِدَ الضِّرَارِ رَافِعَهْ","Kemudian beliau berperang ke Tabuk pada tahun kesembilan, dan menghancurkan Masjid Dhirar."],
+["وَحَجَّ بِالنَّاسِ أَبُو بَكْرٍ وَثَمْ","تَلَا بَرَاءَةً عَلِيٌّ وَحَتَمْ","Abu Bakar memimpin haji manusia; lalu Ali membacakan surah Bara’ah dan menetapkan"],
+["أَنْ لَا يَحُجَّ مُشْرِكٌ بَعْدُ وَلَا","يَطُوفُ عَارٍ ذَا بِأَمْرٍ فُعِلَا","bahwa setelah itu orang musyrik tidak boleh berhaji dan orang telanjang tidak boleh thawaf; itu dilakukan atas perintah."],
+["وَجَاءَتِ الْوُفُودُ فِيهَا تَتْرَى","هَذَا وَمِنْ نِسَاهُ آلَى شَهْرَا","Pada tahun itu rombongan-rombongan utusan datang silih berganti; dan beliau bersumpah menjauhi istri-istrinya selama sebulan."],
+["ثُمَّ النَّجَاشِيَّ نَعَى وَصَلَّى","عَلَيْهِ مِنْ طَيْبَةَ نَالَ الْفَضْلَا","Kemudian beliau mengabarkan wafatnya An-Najasyi dan menshalatkannya dari Madinah, sehingga meraih keutamaan."],
+["وَمَاتَ إِبْرَاهِيمُ فِي الْعَامِ الْأَخِيرْ","وَالْبَجَلِيْ أَسْلَمَ وَاسْمُهُ جَرِيرْ","Ibrahim wafat pada tahun terakhir; dan Al-Bajali masuk Islam, namanya Jarir."],
+["وَحَجَّ حِجَّةَ الْوَدَاعِ قَارِنَا","وَوَقَفَ الْجُمْعَةَ فِيهَا آمِنَا","Beliau menunaikan Haji Wada’ dengan cara qiran, dan wukuf pada hari Jumat dalam keadaan aman."],
+["وَأُنْزِلَتْ فِي الْيَوْمِ بُشْرَى لَكُمُ","الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمُ","Pada hari itu turun kabar gembira bagi kalian: “Pada hari ini telah Kusempurnakan agamamu untukmu.”"],
+["وَمَوْتُ رَيْحَانَةَ بَعْدَ عَوْدِهِ","وَالتِّسْعُ عِشْنَ مُدَّةً مِنْ بَعْدِهِ","Raihanah wafat sepulang beliau dari haji; dan sembilan istri beliau hidup beberapa lama setelah beliau."],
+["وَيَوْمَ الِاثْنَيْنِ قَضَى يَقِينَا","إِذْ أَكْمَلَ الثَّلَاثَ وَالسِّتِّينَا","Pada hari Senin beliau wafat, pasti, ketika genap berusia enam puluh tiga tahun."],
+["وَالدَّفْنُ فِي بَيْتِ ابْنَةِ الصِّدِّيقِ","فِي مَوْضِعِ الْوَفَاةِ عَنْ تَحْقِيقِ","Beliau dimakamkan di rumah putri Ash-Shiddiq (Aisyah), di tempat wafatnya, menurut penelitian."],
+["وَمُدَّةُ التَّمْرِيضِ خُمْسَا شَهْرِ","وَقِيلَ بَلْ ثُلْثٌ وَخُمْسٌ فَادْرِ","Lama sakit beliau dua perlima bulan; ada pula yang mengatakan sepertiga ditambah seperlima, ketahuilah."],
+["وَتَمَّتِ الْأُرْجُوزَةُ الْمِيئِيَّةْ","فِي ذِكْرِ حَالِ أَشْرَفِ الْبَرِيَّةْ","Selesailah Urjuzah Mi’iyyah ini, tentang kisah hidup manusia termulia."],
+["صَلَّى عَلَيْهِ اللهُ رَبِّي وَعَلَى","صِحَابِهِ وَآلِهِ وَمَنْ تَلَا","Semoga Allah, Tuhanku, melimpahkan shalawat kepada beliau, juga kepada para sahabat, keluarga, dan siapa pun yang mengikuti mereka."]
+];
+const L=["Tunas Kecil","Pemuda Jujur","Pembawa Cahaya","Sabar & Teguh","Pelayar Hijrah","Pejuang Badar","Penjaga Madinah","Penuh Damai","Fathu Makkah","Cahaya Terakhir"];
+const T=["Kelahiran & masa kecil","Khadijah & Ka’bah","Wahyu & dakwah","Duka, Isra’ & baiat","Hijrah ke Madinah","Badar & sesudahnya","Ahzab & fitnah Ifk","Hudaibiyah & Khaibar","Fathu Makkah & Tabuk","Haji Wada’ & wafat"];
+const B=["🌱","⭐","🌙","🛡️","⛵","⚔️","🏰","🕊️","🕋","🌟"];
+const SC=["🌅 🏜️ 👶","🐪 🌴 🏪","🌙 ⛰️ 📜","🌧️ 🕌 🤝","🐪 🏜️ 🌅","⚔️ 💧 🏜️","🏰 🌵 🌙","🕊️ ✍️ 🐪","🕋 🌄 👣","🌟 🕌 🤲"];
+const FK=["Nabi ﷺ lahir di Makkah pada Tahun Gajah, tahun ketika pasukan bergajah Abrahah gagal menyerang Ka’bah.","Sejak muda Nabi ﷺ dijuluki Al-Amin, orang yang dapat dipercaya. Beliau juga menyelesaikan perselisihan Hajar Aswad dengan adil, yaitu dengan meletakkannya di atas kain yang dipegang bersama oleh para pemuka kabilah.","Wahyu pertama adalah awal surah Al-‘Alaq, yang dimulai dengan perintah Iqra’ (bacalah).","Tahun wafatnya Abu Thalib dan Khadijah disebut ‘Amul Huzni (tahun duka cita). Dari peristiwa Isra’ Mi’raj, umat Islam mendapat perintah shalat lima waktu.","Sesampainya di Madinah, Nabi ﷺ mendirikan Masjid Quba’ dan Masjid Nabawi, lalu mempersaudarakan kaum Muhajirin dan Anshar.","Perang Badar terjadi pada 17 Ramadhan tahun kedua Hijriah. Allah memenangkan kaum muslimin meski jumlah mereka jauh lebih sedikit.","Dalam perang Khandaq (Ahzab), kaum muslimin menggali parit di sekeliling Madinah atas usul Salman Al-Farisi.","Pada perjanjian Hudaibiyah, Nabi ﷺ memilih jalan damai. Setelahnya, beliau mengirim surat kepada para raja untuk mengajak mereka kepada Islam.","Saat Fathu Makkah, Nabi ﷺ memasuki kota Makkah dan memaafkan penduduknya.","Pada Haji Wada’ turun ayat tentang disempurnakannya agama Islam. Nabi ﷺ wafat di Madinah pada hari Senin, dalam usia 63 tahun."];
+const AK=["Menyayangi dan menghormati keluarga: ibu, kakek, dan paman.","Jujur dan dapat dipercaya, baik saat berdagang maupun berbicara.","Semangat belajar, serta berani dan santun dalam mengajak kepada kebaikan.","Sabar ketika sedih, dan tetap menjaga shalat.","Saling menolong dan berbagi dengan saudara seiman.","Bersungguh-sungguh dan bertawakal kepada Allah.","Bermusyawarah dan bekerja sama.","Memilih damai dan menepati janji.","Pemaaf dan rendah hati.","Mencintai Nabi ﷺ dengan bershalawat dan meneladani beliau."];
+const fx=p=>Object.assign({stars:{},hafal:{},paid:{},coins:0,wrong:{},name:""},p);
+let G={cur:"a",pr:{a:fx({})},theme:""};
+try{const o=JSON.parse(localStorage.getItem("um2")||"null");
+ if(o&&o.pr&&o.pr[o.cur])G=o;
+ else{const old=JSON.parse(localStorage.getItem("um1")||"null");if(old)G.pr.a=fx(old)}}catch(e){}
+for(const k in G.pr)G.pr[k]=fx(G.pr[k]);
+let P=G.pr[G.cur];
+const save=()=>{try{localStorage.setItem("um2",JSON.stringify(G))}catch(e){}};
+if(G.theme)document.documentElement.dataset.theme=G.theme;
+const $=document.getElementById("app");
+let S={v:"home",lv:0,i:0,hide:0,q:null};
+const ts=()=>Object.values(P.stars).reduce((a,b)=>a+b,0),hf=()=>Object.keys(P.hafal).length;
+const open_=l=>l==0||(P.stars[l-1]||0)>=1;
+const RW=[
+{e:"🌴",n:"Stiker Kurma",d:"Kumpulkan 3 bintang",ok:()=>ts()>=3},
+{e:"🥉",n:"Medali Perunggu",d:"Kumpulkan 10 bintang",ok:()=>ts()>=10},
+{e:"🥈",n:"Medali Perak",d:"Kumpulkan 18 bintang",ok:()=>ts()>=18},
+{e:"🥇",n:"Medali Emas",d:"Kumpulkan 24 bintang",ok:()=>ts()>=24},
+{e:"🏆",n:"Piala Cahaya Sirah",d:"Raih semua 30 bintang",ok:()=>ts()>=30},
+{e:"🎀",n:"Pita Hafiz Cilik",d:"Hafal 50 bait",ok:()=>hf()>=50},
+{e:"👑",n:"Mahkota Hafiz",d:"Hafal 100 bait",ok:()=>hf()>=100}];
+const sh=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+const H=()=>`<div class=w><div class=hero><svg class=lg role=img aria-label="Logo Urjuzah Mi’iyyah" viewBox="0 0 100 100"><defs><linearGradient id=lgg x1=0 y1=0 x2=1 y2=1><stop offset=0 stop-color=#0b5d4b /><stop offset=1 stop-color=#2fa36b /></linearGradient></defs><rect width=100 height=100 fill=url(#lgg) /><path d="M50 4L60.3 25.1L82.5 17.5L74.9 39.7L96 50L74.9 60.3L82.5 82.5L60.3 74.9L50 96L39.7 74.9L17.5 82.5L25.1 60.3L4 50L25.1 39.7L17.5 17.5L39.7 25.1Z" fill=#fff opacity=.1 /><g transform="translate(-2 0)"><path d="M26.5 27L39.5 21V52C39.5 61 43.5 66.5 52 66.5C61 66.5 68 60 70.5 49C72 41 75 34 78 29C77 36 77 41 76.3 48C74.5 66 66 79.5 52 79.5C37 79.5 26.5 69 26.5 52Z" fill=#fff3cf /><path d="M54.5 32.5L56.1 37.1L60.5 35L58.4 39.4L63 41L58.4 42.6L60.5 47L56.1 44.9L54.5 49.5L52.9 44.9L48.5 47L50.6 42.6L46 41L50.6 39.4L48.5 35L52.9 37.1Z" fill=#ffc93c /></g></svg><h1>Urjuzah Mi’iyyah</h1><p class=mu>Kisah Nabi Muhammad ﷺ dalam 100 bait</p></div>
+<div class=st>${P.name?`<span class=chip>👤 ${esc(P.name)}</span>`:""}<span class=chip>🌴 ${P.coins}</span><span class=chip>⭐ ${ts()}/30</span><span class=chip>📖 ${hf()}/100</span></div>
+<div class=bar><i style="width:${hf()}%"></i></div>
+<div class=ro><button class="btn y" onclick="go('rw')">🎁 Hadiahku</button><button class=btn onclick="go('pf')">👤 Profil</button></div>
+<button class=btn onclick="qz(-1)">🎓 Ujian Akhir (10 soal)</button>
+<button class=btn ${Object.keys(P.wrong).length?"":"disabled"} onclick="qz(-2)">🔁 Latih bait yang sering salah (${Object.keys(P.wrong).length})</button>
+<div class=g>${L.map((n,l)=>{const o=open_(l),s=P.stars[l]||0;return `<button class=lv style="--c:hsl(${l*36} 85% 58%)" ${o?`onclick="lvl(${l})"`:"disabled"}><b>${o?B[l]:"🔒"}</b><small>Level ${l+1}</small><strong>${n}</strong><em>${T[l]}</em><span>${"⭐".repeat(s)}${"☆".repeat(3-s)}</span></button>`}).join("")}</div>
+<div class=ft>Matn: Al-Urjuzah al-Mi’iyyah fi Dzikri Hali Asyrafil Bariyyah</div></div>`;
+const V=()=>{const l=S.lv;return `<div class=w><button class=bk onclick="go('home')">← Beranda</button><div class=ban style="--c:hsl(${l*36} 85% 58%)">${SC[l]}</div><h2>${B[l]} Level ${l+1}: ${L[l]}</h2><p class=mu>${T[l]} · bait ${l*10+1}–${l*10+10}</p>
+<div class=fk style="--c:hsl(${l*36} 85% 58%)"><b>💡 Tahukah kamu?</b><br>${FK[l]}</div><div class=fk style="--c:hsl(${l*36} 85% 58%)"><b>🌟 Akhlak yang bisa dicontoh</b><br>${AK[l]}</div>
+${D.slice(l*10,l*10+10).map((d,k)=>{const i=l*10+k;return `<button class=row onclick="bt(${i})"><span class=n>${i+1}</span><span class=ar2 lang=ar>${d[0]}</span><span>${P.hafal[i]?"✅":""}</span></button>`}).join("")}
+<button class="btn y" onclick="qz(${l})">⭐ Mulai Kuis</button></div>`};
+const Bt=()=>{const i=S.i,d=D[i],l=i/10|0;return `<div class=w><button class=bk onclick="lvl(${l})">← Level ${l+1}</button>
+<div class=card><div class=no>Bait ${i+1} dari 100</div><div class=ar lang=ar>${d[0]}<br><span class="${S.hide?"hid":""}" onclick="this.classList.toggle('hid')">${d[1]}</span></div><div class=tr>${d[2]}</div></div>
+<div class=ro><button class=btn aria-label="Bait sebelumnya" onclick="bt(${i-1})" ${i?"":"disabled"}>⬅️</button><button class=btn onclick="S.hide^=1;R()">${S.hide?"👀 Buka":"🙈 Tutup separuh"}</button><button class=btn aria-label="Bait berikutnya" onclick="bt(${i+1})" ${i<99?"":"disabled"}>➡️</button></div>
+<button class="btn ${P.hafal[i]?"g2":"y"}" onclick="hafal(${i})">${P.hafal[i]?"✅ Sudah hafal":"Aku sudah hafal! 🎉"}</button></div>`};
+const Z=()=>{const q=S.q;if(q.k>=q.n)return Zr();const c=q.Q[q.k],d=D[c.i],x=c.t?0:1;
+return `<div class=w><button class=bk onclick="${q.l>=0?`lvl(${q.l})`:"go('home')"}">← Keluar kuis</button><div class=mu>Soal ${q.k+1} dari ${q.n}</div><div class=bar><i style="width:${q.k*100/q.n}%"></i></div>
+<div class=card><div class=no>${["Lengkapi bait ini:","Bait manakah yang artinya:","Bait apa yang datang setelah ini?"][c.t]}</div>${c.t==1?`<div class=tr style="border:0;margin:0;padding:0">${d[2]}</div>`:`<div class=ar lang=ar>${d[0]}<br>${c.t==2?d[1]:"…"}</div>`}</div>
+${c.opts.map(j=>{const ok=j==c.z,cl=q.a==null?"":ok?"ok":q.a==j?"no2":"";return `<button class="opt ${cl}" ${q.a==null?`onclick="ans(${j})"`:"disabled"}><span class=ar2 lang=ar style="display:block">${D[j][c.t?0:1]}</span></button>`}).join("")}
+${q.a!=null?`<div class="fb ${q.a==c.z?"pop":""}"><div class=mc>${q.a==c.z?"🐪✨":"🐪💭"}</div>${q.a==c.z?"Hebat! 🎉":"Belum tepat, ayo coba lagi! Jawaban benar berwarna hijau."}</div><button class="btn y" onclick="nx()">Lanjut ➡️</button>`:""}</div>`};
+const Zr=()=>{const q=S.q,l=q.l;return `<div class="w ct"><div class=big>${q.s||q.sc>=q.n*.8?"🎉":"💪"}</div><h2>Skor ${q.sc} dari ${q.n}</h2>${q.l>=0?`<div class=stars>${"⭐".repeat(q.s)}${"☆".repeat(3-q.s)}</div>`:""}<p>+${q.gain} 🌴 kurma</p>
+${q.s&&l<9?`<p>Level ${l+2} terbuka! 🔓</p>`:""}${q.nw>0?`<p class=gift>🎁 Hadiah baru terbuka! Lihat di Hadiahku</p>`:""}${q.s||l<0?"":"<p>Butuh minimal 3 jawaban benar untuk 1 bintang. Baca lagi baitnya, yuk!</p>"}
+<button class="btn y" onclick="qz(${l})">🔁 Ulangi kuis</button>${l>=0?`<button class=btn onclick="lvl(${l})">📖 Belajar lagi</button>`:""}<button class=btn onclick="go('home')">🏠 Beranda</button>${q.nw>0?`<button class=btn onclick="go('rw')">🎁 Hadiahku</button>`:""}</div>`};
+const Rw=()=>`<div class=w><button class=bk onclick="go('home')">← Beranda</button><h2>🎁 Hadiahku</h2><p class=mu>🌴 ${P.coins} kurma · ⭐ ${ts()}/30 bintang · 📖 ${hf()}/100 bait hafal</p>
+<button class="btn y" ${L.every((_,l)=>P.stars[l])?"":"disabled"} onclick="go('ce')">📜 Sertifikat${L.every((_,l)=>P.stars[l])?"":" (selesaikan semua level)"}</button>
+<h3>Lencana level</h3><div class=bd>${B.map((e,l)=>`<div class="b ${P.stars[l]?"on":""}"><b>${e}</b><small>${L[l]}</small></div>`).join("")}</div>
+<h3>Hadiah spesial</h3>${RW.map(r=>`<div class="rw ${r.ok()?"on":""}"><b>${r.ok()?r.e:"🔒"}</b><div><strong>${r.n}</strong><br><small>${r.d}</small></div></div>`).join("")}</div>`;
+function R(){$.innerHTML={home:H,lv:V,bt:Bt,qz:Z,rw:Rw,ce:Ce,pf:Pf}[S.v]()}
+function go(v){S.v=v;S.cf=S.cf2=0;R();scrollTo(0,0)}
+function addPf(){const v=document.getElementById("np2").value.trim();if(!v)return;const id="p"+Date.now();G.pr[id]=fx({name:v});G.cur=id;P=G.pr[id];save();R()}
+function swPf(id){G.cur=id;P=G.pr[id];S.cf=S.cf2=0;save();R()}
+function rst(){if(!S.cf){S.cf=1;return R()}Object.assign(P,fx({name:P.name}));S.cf=0;save();R()}
+function dlp(){if(!S.cf2){S.cf2=1;return R()}delete G.pr[G.cur];G.cur=Object.keys(G.pr)[0];P=G.pr[G.cur];S.cf2=0;save();R()}
+function th(t){G.theme=t;if(t)document.documentElement.dataset.theme=t;else delete document.documentElement.dataset.theme;save();R()}
+const Pf=()=>`<div class=w><button class=bk onclick="go('home')">← Beranda</button><h2>👤 Profil & Pengaturan</h2>
+<h3>Profil anak</h3>${Object.entries(G.pr).map(([id,p])=>`<button class="btn ${id==G.cur?"y":""}" onclick="swPf('${id}')">${id==G.cur?"✅ ":""}${esc(p.name||"Hafiz Cilik")} · ⭐ ${Object.values(p.stars).reduce((a,b)=>a+b,0)} · 📖 ${Object.keys(p.hafal).length}</button>`).join("")}
+<label>Nama profil ini<br><input value="${esc(P.name||"")}" maxlength=30 placeholder="Nama anak" oninput="P.name=this.value;save()"></label>
+<label>Tambah anak lain<br><input id=np2 maxlength=30 placeholder="Nama anak"></label><button class="btn g2" onclick="addPf()">➕ Tambah profil</button>
+<h3>Tema</h3><div class=ro><button class=btn onclick="th('')">Otomatis</button><button class=btn onclick="th('light')">☀️ Terang</button><button class=btn onclick="th('dark')">🌙 Gelap</button></div>
+<h3>Data</h3><button class=btn onclick="rst()">${S.cf?"⚠️ Yakin? Ketuk lagi untuk menghapus progres":"🗑️ Atur ulang progres profil ini"}</button>
+${Object.keys(G.pr).length>1?`<button class=btn onclick="dlp()">${S.cf2?"⚠️ Yakin? Ketuk lagi untuk menghapus profil":"❌ Hapus profil ini"}</button>`:""}</div>`;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const Ce=()=>`<div class=w><button class="bk np" onclick="go('rw')">← Hadiahku</button><label class=np>Nama anak<br><input value="${esc(P.name||"")}" maxlength=40 oninput="P.name=this.value;save();cn.textContent=this.value||'Hafiz Cilik'"></label>
+<div class=cert><div class=big>🏅</div><div>Sertifikat</div><h2>Urjuzah Mi’iyyah</h2><p>Dengan bangga diberikan kepada</p><h1 id=cn>${esc(P.name||"Hafiz Cilik")}</h1><p>yang telah menyelesaikan seluruh 10 level sirah Nabi ﷺ, meraih ${ts()} bintang dan menghafal ${hf()} dari 100 bait.</p><p>${new Date().toLocaleDateString("id-ID",{day:"numeric",month:"long",year:"numeric"})}</p></div>
+<p class="mu np">Untuk menyimpan, buka menu Export → PDF pada halaman ini.</p></div>`;
+function lvl(l){S.lv=l;go("lv")}
+function bt(i){S.i=i;go("bt")}
+function hafal(i){if(P.hafal[i])delete P.hafal[i];else{P.hafal[i]=1;if(!P.paid[i]){P.paid[i]=1;P.coins+=2}}save();R()}
+function qz(l){
+ const pool=l>=0?[...Array(10).keys()].map(k=>l*10+k):l==-1?[...Array(100).keys()].filter(i=>open_(i/10|0)):Object.keys(P.wrong).map(Number);
+ const ids=sh(pool).slice(0,l==-1?10:5);
+ const Q=ids.map((i,k)=>{const t=k%3==2&&i<99?2:k%2,x=t?0:1,z=t==2?i+1:i;
+  const oth=sh(D.map((_,j)=>j).filter(j=>j!=z&&D[j][x]!=D[z][x])).slice(0,2);
+  return {t,i,z,opts:sh([z,...oth])}});
+ S.q={l,Q,n:Q.length,k:0,sc:0,a:null,before:RW.filter(r=>r.ok()).length};go("qz");
+}
+function ans(j){const q=S.q,c=q.Q[q.k];q.a=j;
+ if(j==c.z){q.sc++;if(P.wrong[c.i]){P.wrong[c.i]--;if(!P.wrong[c.i])delete P.wrong[c.i]}}else P.wrong[c.i]=(P.wrong[c.i]||0)+1;
+ save();R()}
+function nx(){const q=S.q;q.k++;q.a=null;
+ if(q.k>=q.n&&!q.done){q.done=1;
+  if(q.l>=0){const r=q.sc/q.n,s=r==1?3:r>=.8?2:r>=.6?1:0;q.s=s;P.stars[q.l]=Math.max(P.stars[q.l]||0,s);q.gain=q.sc*3+(s==3?5:0)}
+  else{q.s=0;q.gain=q.sc*2}
+  P.coins+=q.gain;save();
+  q.nw=RW.filter(r=>r.ok()).length-q.before}
+ R();scrollTo(0,0)}
+R();
+if("serviceWorker"in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script></body></html>
