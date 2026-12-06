@@ -4,7 +4,7 @@
 <title>Urjuzah Mi’iyyah Anak — Hafalan Sirah Nabi ﷺ</title>
 <meta name="description" content="Belajar dan menghafal Urjuzah Mi’iyyah, 100 bait sirah Nabi Muhammad ﷺ, lengkap dengan terjemah Indonesia, level, kuis, dan hadiah untuk anak-anak.">
 <meta name="theme-color" content="#2fa36b">
-<meta name="version" content="1.1.1">
+<meta name="version" content="1.2.0">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Urjuzah Mi’iyyah Anak">
 <meta property="og:description" content="Hafalan 100 bait sirah Nabi ﷺ dengan terjemah, level, kuis, dan hadiah.">
@@ -86,6 +86,41 @@ button:focus-visible,input:focus-visible{outline:3px solid #ff8a00;outline-offse
 .cr{width:calc(100% - 32px);max-width:608px;margin:16px auto 0;padding:16px 0 104px;border-top:2px dashed var(--ln);text-align:center;color:var(--mu);font-size:13px;line-height:1.6}
 .cr a{color:var(--pd);text-decoration:none}.cr b{font-weight:600}.hrt{color:#e5484d}
 @media print{.np,.nav,.cr{display:none!important}}
+
+:root{--sky:#d9f0ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--sky:#12363a}}
+:root[data-theme="dark"]{--sky:#12363a}
+body{background:linear-gradient(var(--sky) 0,var(--bg) 280px) no-repeat var(--bg);font-size:17px}
+.btn{min-height:56px;font-size:18px;border-radius:20px}.btn.g2{background:#1a7f53;border-color:#1a7f53;box-shadow:0 4px 0 #0f5a3a}.btn.big{min-height:64px;font-size:20px}
+.n{background:#ffb02e;color:#23303a}.row{padding:10px 12px;border-radius:18px;min-height:60px}
+.card,.card2{box-shadow:0 5px 0 var(--ln)}.opt{padding:10px 12px;min-height:64px}
+.hero2{display:flex;gap:12px;align-items:center;margin:6px 0 12px}
+.mas{font-size:64px;line-height:1;animation:bob 2.4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-6px)}}
+.bub{position:relative;flex:1;background:var(--cd);border:3px solid var(--ln);border-radius:22px;padding:12px 14px;font-weight:600}
+.bub:before{content:"";position:absolute;left:-11px;top:26px;border:8px solid transparent;border-right:11px solid var(--ln);border-left:0}
+.nmr{margin-top:8px}
+.go{background:linear-gradient(135deg,#fff3c4,#ffd966);color:#23303a;border:3px solid #ffc93c;border-radius:26px;padding:18px 16px;text-align:center;margin:12px 0;box-shadow:0 5px 0 #d9a400}
+.go h2{margin:4px 0}.go p{margin:4px 0 12px}.ge{font-size:48px;line-height:1.1}
+.go .btn.y{background:#1a7f53;border-color:#1a7f53;color:#fff;box-shadow:0 4px 0 #0f5a3a}
+.map{padding:10px 0 12px}
+.mn{display:flex;flex-direction:column;align-items:center;gap:1px;width:34%;min-width:112px;padding:10px 6px;background:var(--cd);border:3px solid var(--c);border-radius:24px;box-shadow:0 5px 0 var(--c);color:var(--tx);font:600 14px Fredoka,sans-serif;cursor:pointer;position:relative}
+.mb{font-size:38px;line-height:1.1}.mn strong{font-size:15px}.mn em{font-style:normal;color:var(--mu);font-size:13px}
+.mn.lk,.lq.lk{filter:grayscale(1);opacity:.55}
+.mn.cu{transform:scale(1.06);outline:4px solid #ffc93c88}
+.mn.cu:after{content:"🐪";position:absolute;top:-24px;right:-6px;font-size:30px;animation:bob 1.6s infinite}
+.fp{width:34%;text-align:center;font-size:18px;letter-spacing:6px;padding:8px 0;opacity:.7}
+.steps{display:flex;gap:6px;margin:10px 0}.steps span{flex:1;text-align:center;background:var(--cd);border:2px solid var(--ln);border-radius:14px;padding:8px 2px;font-size:14px;font-weight:600}
+.dots{display:flex;gap:5px;margin-top:8px}.dots i{flex:1;height:14px;border-radius:7px;background:var(--ln)}.dots i.on{background:var(--pr)}
+.seg{display:flex;gap:6px;margin:12px 0 4px}.seg button{flex:1;min-height:56px;border:2px solid var(--ln);border-radius:16px;background:var(--cd);color:var(--tx);font:600 14px Fredoka,sans-serif;cursor:pointer}.seg button.on{background:#ffc93c;border-color:#ffc93c;color:#23303a}
+.pk{display:inline-block;font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;transition:filter .2s;direction:inherit;text-align:inherit;line-height:inherit}.pk.hid{filter:blur(9px)}
+.ar{font-size:34px}.tr{background:#ffc93c22;border-radius:14px;padding:10px;border-top:0}
+details.fk summary{font-weight:600;cursor:pointer;font-size:17px}details.fk p{margin:8px 0 0}
+.lt2{display:block;font-size:14px;color:var(--pd);margin-top:2px}
+.toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#23303a;color:#fff;padding:12px 18px;border-radius:99px;font-weight:600;z-index:20;max-width:90%;text-align:center;animation:tp .25s}
+@keyframes tp{from{opacity:0;transform:translate(-50%,10px)}}
+.chs{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:6px 0}.chs .btn{width:auto;margin:0;min-height:44px;padding:6px 14px;font-size:15px}
+.nav button{font-size:13px}.nav .ic{width:30px;height:30px}
+@media(prefers-reduced-motion:reduce){.mas,.mn.cu:after,.toast{animation:none}}
 </style></head><body><div id="app"></div>
 <script>
 const D=[
@@ -198,7 +233,7 @@ const SC=["🌅 🏜️ 👶","🐪 🌴 🏪","🌙 ⛰️ 📜","🌧️ 🕌 
 const FK=["Nabi ﷺ lahir di Makkah pada Tahun Gajah, tahun ketika pasukan bergajah Abrahah gagal menyerang Ka’bah.","Sejak muda Nabi ﷺ dijuluki Al-Amin, orang yang dapat dipercaya. Beliau juga menyelesaikan perselisihan Hajar Aswad dengan adil, yaitu dengan meletakkannya di atas kain yang dipegang bersama oleh para pemuka kabilah.","Wahyu pertama adalah awal surah Al-‘Alaq, yang dimulai dengan perintah Iqra’ (bacalah).","Tahun wafatnya Abu Thalib dan Khadijah disebut ‘Amul Huzni (tahun duka cita). Dari peristiwa Isra’ Mi’raj, umat Islam mendapat perintah shalat lima waktu.","Sesampainya di Madinah, Nabi ﷺ mendirikan Masjid Quba’ dan Masjid Nabawi, lalu mempersaudarakan kaum Muhajirin dan Anshar.","Perang Badar terjadi pada 17 Ramadhan tahun kedua Hijriah. Allah memenangkan kaum muslimin meski jumlah mereka jauh lebih sedikit.","Dalam perang Khandaq (Ahzab), kaum muslimin menggali parit di sekeliling Madinah atas usul Salman Al-Farisi.","Pada perjanjian Hudaibiyah, Nabi ﷺ memilih jalan damai. Setelahnya, beliau mengirim surat kepada para raja untuk mengajak mereka kepada Islam.","Saat Fathu Makkah, Nabi ﷺ memasuki kota Makkah dan memaafkan penduduknya.","Pada Haji Wada’ turun ayat tentang disempurnakannya agama Islam. Nabi ﷺ wafat di Madinah pada hari Senin, dalam usia 63 tahun."];
 const AK=["Menyayangi dan menghormati keluarga: ibu, kakek, dan paman.","Jujur dan dapat dipercaya, baik saat berdagang maupun berbicara.","Semangat belajar, serta berani dan santun dalam mengajak kepada kebaikan.","Sabar ketika sedih, dan tetap menjaga shalat.","Saling menolong dan berbagi dengan saudara seiman.","Bersungguh-sungguh dan bertawakal kepada Allah.","Bermusyawarah dan bekerja sama.","Memilih damai dan menepati janji.","Pemaaf dan rendah hati.","Mencintai Nabi ﷺ dengan bershalawat dan meneladani beliau."];
 const LOGO=`<svg class=lg role=img aria-label="Logo Urjuzah Mi’iyyah" viewBox="0 0 100 100"><defs><linearGradient id=lgg x1=0 y1=0 x2=1 y2=1><stop offset=0 stop-color=#0b5d4b /><stop offset=1 stop-color=#2fa36b /></linearGradient></defs><rect width=100 height=100 fill=url(#lgg) /><path d="M50 4L60.3 25.1L82.5 17.5L74.9 39.7L96 50L74.9 60.3L82.5 82.5L60.3 74.9L50 96L39.7 74.9L17.5 82.5L25.1 60.3L4 50L25.1 39.7L17.5 17.5L39.7 25.1Z" fill=#fff opacity=.1 /><g transform="translate(-2 0)"><path d="M26.5 27L39.5 21V52C39.5 61 43.5 66.5 52 66.5C61 66.5 68 60 70.5 49C72 41 75 34 78 29C77 36 77 41 76.3 48C74.5 66 66 79.5 52 79.5C37 79.5 26.5 69 26.5 52Z" fill=#fff3cf /><path d="M54.5 32.5L56.1 37.1L60.5 35L58.4 39.4L63 41L58.4 42.6L60.5 47L56.1 44.9L54.5 49.5L52.9 44.9L48.5 47L50.6 42.6L46 41L50.6 39.4L48.5 35L52.9 37.1Z" fill=#ffc93c /></g></svg>`;
-const VER="1.1.1";
+const VER="1.2.0";
 const fx=p=>Object.assign({stars:{},hafal:{},paid:{},coins:0,wrong:{},name:"",last:null},p);
 let G={cur:"a",pr:{a:fx({})},theme:""};
 try{const o=JSON.parse(localStorage.getItem("um2")||"null");
@@ -236,35 +271,49 @@ rw:`<path d="M8.3 3l3.7 6.2L15.7 3"/><circle cx=12 cy=15 r=5.6 /><path class=a d
 pf:`<circle cx=12 cy=10.2 r=3.8 /><path class=a d="M8.2 9c.2-2.6 1.8-4.2 3.8-4.2S15.6 6.4 15.8 9z"/><path d="M5 20.5c.8-3.6 3.6-5.4 7-5.4s6.2 1.8 7 5.4"/>`};
 const ico=(k,c="")=>`<svg class="ic ${c}" viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>`;
 const Nav=()=>S.v=="qz"?"":`<nav class=nav aria-label="Menu utama"><div>${TABS.map(([v,n])=>{const on=TAB[S.v]==TAB[v];return `<button class="${on?"on":""}" ${on?"aria-current=page":""} onclick="go('${v}')">${ico(v)}${n}</button>`}).join("")}</div></nav>`;
-const H=()=>{const l=cur(),la=P.last;return `<div class=w><div class=hero>${LOGO}<h1>Urjuzah Mi’iyyah</h1><p class=mu>Kisah Nabi Muhammad ﷺ dalam 100 bait</p></div>
-<div class=st>${P.name?`<span class=chip>👤 ${esc(P.name)}</span>`:""}<span class=chip>🌴 ${P.coins}</span><span class=chip>⭐ ${ts()}/30</span></div>
-<div class=card2><div class=row2><b>Hafalan</b><span>${hf()} dari 100 bait</span></div><div class=bar><i style="width:${hf()}%"></i></div></div>
-<div class=card2><b>Lanjutkan belajar</b><p class=mu>${la==null?"Mulai dari bait pertama.":`Terakhir dibuka: bait ${la+1}`}</p><button class="btn y" onclick="bt(${la==null?0:la})">📖 ${la==null?"Mulai belajar":"Lanjutkan"}</button></div>
-<div class=card2 style="--c:${hue(l)}"><b>${B[l]} Misi: Level ${l+1} · ${L[l]}</b><p class=mu>${(P.stars[l]||0)?"Raih 3 bintang untuk menyempurnakan level ini.":"Selesaikan kuis untuk membuka level berikutnya."}</p><div class=ro><button class=btn onclick="lvl(${l})">Materi</button><button class="btn g2" onclick="qz(${l})">⭐ Kuis</button></div></div>
-<div class=card2 style="--c:${hue(l)}"><b>💡 Tahukah kamu?</b><p>${FK[l]}</p></div>
-<div class=ft>Matn: Al-Urjuzah al-Mi’iyyah fi Dzikri Hali Asyrafil Bariyyah</div></div>`};
-const Lg=()=>`<div class=w><h2>${ico("learn","hi")} Belajar</h2><p class=mu>Pilih level, baca baitnya, lalu uji hafalanmu.</p><div class=g>${L.map((n,l)=>{const o=open_(l),s=P.stars[l]||0;return `<button class=lv style="--c:${hue(l)}" ${o?`onclick="lvl(${l})"`:"disabled"}><b>${o?B[l]:"🔒"}</b><small>Level ${l+1}</small><strong>${n}</strong><em>${T[l]}</em><span>${"⭐".repeat(s)}${"☆".repeat(3-s)}</span><small>${lh(l)}/10 hafal</small></button>`}).join("")}</div></div>`;
-const V=()=>{const l=S.lv;return `<div class=w><button class=bk onclick="go('learn')">← Semua level</button>
+const MIN=3,hs=()=>Object.keys(P.hafal).map(Number),hl=l=>hs().filter(i=>(i/10|0)==l),cov=n=>n>=10?3:n>=6?2:n>=3?1:0;
+const toast=m=>{document.querySelectorAll(".toast").forEach(e=>e.remove());const e=document.createElement("div");e.className="toast";e.setAttribute("role","status");e.textContent=m;document.body.appendChild(e);setTimeout(()=>e.remove(),2600)};
+const step=()=>{const l=cur(),n=hl(l).length,u=[...Array(10).keys()].map(k=>l*10+k).find(i=>!P.hafal[i]);
+ if(ts()>=30)return{e:"🎓",t:"Semua level selesai!",s:"Ambil sertifikatmu.",b:"Lihat sertifikat",a:"go('ce')"};
+ if(n<MIN)return{e:"📖",t:hf()?`Hafalkan bait ${u+1}`:"Yuk, kenalan dengan bait pertama!",s:`Hafal ${MIN} bait di Level ${l+1} untuk membuka kuis (${n}/${MIN})`,b:hf()?"Belajar":"Mulai belajar",a:`bt(${u})`};
+ if(!P.stars[l])return{e:"⭐",t:"Saatnya kuis!",s:`Kamu sudah hafal ${n} bait di Level ${l+1}.`,b:"Main kuis",a:`qz(${l})`};
+ if(n<10)return{e:"📖",t:`Tambah hafalan: bait ${u+1}`,s:`Hafal 6 bait untuk ⭐⭐, 10 bait untuk ⭐⭐⭐ (${n}/10)`,b:"Belajar",a:`bt(${u})`};
+ return{e:"⭐",t:"Kuis lagi untuk 3 bintang!",s:"",b:"Main kuis",a:`qz(${l})`}};
+const H=()=>{const s=step(),l=cur();return `<div class=w><div class=hero2><div class=mas aria-hidden=true>🐪</div><div class=bub>${P.name?`Halo, <b>${esc(P.name)}</b>! Ayo belajar kisah Nabi ﷺ 🌟`:`Halo! Aku si Unta. Siapa namamu?<div class=nmr><input id=nm maxlength=30 placeholder="Tulis namamu"><button class="btn g2" onclick="sn()">Simpan</button></div>`}</div></div>
+<div class=st><span class=chip>🌴 ${P.coins}</span><span class=chip>⭐ ${ts()}/30</span><span class=chip>📖 ${hf()}/100</span></div>
+<div class=go><div class=ge>${s.e}</div><h2>${s.t}</h2>${s.s?`<p>${s.s}</p>`:""}<button class="btn y big" onclick="${s.a}">${s.b} ➜</button></div>
+<div class=card2><div class=row2><b>Hafalanku</b><span>${hf()} dari 100 bait</span></div><div class=bar><i style="width:${hf()}%"></i></div></div>
+<details class=fk style="--c:${hue(l)}"><summary>💡 Tahukah kamu?</summary><p>${FK[l]}</p></details></div>`};
+const Lg=()=>{const c=cur(),px=[0,1,2,1];return `<div class=w><h2>${ico("learn","hi")} Petualanganku</h2><p class=mu>Ikuti jejak unta, level demi level 🐾</p><div class=map>${L.map((n,l)=>{const o=open_(l),s=P.stars[l]||0,h=hl(l).length,p=px[l%4],q=px[(l+1)%4];
+return `<button class="mn ${o?"":"lk"} ${l==c?"cu":""}" ${l==c?"id=cur":""} style="--c:${hue(l)};margin-left:${p*33}%" onclick="${o?`lvl(${l})`:"toast('Selesaikan kuis level sebelumnya dulu ya 🔒')"}"><span class=mb>${o?B[l]:"🔒"}</span><small>Level ${l+1}</small><strong>${n}</strong><em>📖 ${h}/10</em><span>${"⭐".repeat(s)}${"☆".repeat(3-s)}</span></button>${l<9?`<div class=fp aria-hidden=true style="margin-left:${(p+q)/2*33}%">🐾🐾</div>`:""}`}).join("")}</div></div>`};
+const V=()=>{const l=S.lv,h=hl(l).length;return `<div class=w><button class=bk onclick="go('learn')">← Peta petualangan</button>
 <div class=ban style="--c:${hue(l)}">${SC[l]}</div><h2>${B[l]} Level ${l+1}: ${L[l]}</h2><p class=mu>${T[l]} · bait ${l*10+1}–${l*10+10}</p>
-<div class=fk style="--c:${hue(l)}"><b>💡 Tahukah kamu?</b><br>${FK[l]}</div><div class=fk style="--c:${hue(l)}"><b>🌟 Akhlak yang bisa dicontoh</b><br>${AK[l]}</div>
-${D.slice(l*10,l*10+10).map((d,k)=>{const i=l*10+k;return `<button class=row onclick="bt(${i})"><span class=n>${i+1}</span><span class=ar2 lang=ar>${d[0]}</span><span>${P.hafal[i]?"✅":""}</span></button>`}).join("")}
-<button class="btn y" onclick="qz(${l})">⭐ Mulai kuis level ini</button></div>`};
-const Bt=()=>{const i=S.i,d=D[i],l=i/10|0;return `<div class=w><button class=bk onclick="lvl(${l})">← Level ${l+1}</button>
-<div class=card style="border-color:${hue(l)}"><div class=no>${B[l]} Level ${l+1} · Bait ${i+1} dari 100</div><div class=ar lang=ar>${d[0]}<br><span class="h2 ${S.hide?"hid":""}" onclick="tgh()">${d[1]}</span></div>${G.lat!==false?`<div class=lt>${LT[i][0]}<br><span class="h2 ${S.hide?"hid":""}" onclick="tgh()">${LT[i][1]}</span></div>`:""}<div class=tr>${d[2]}</div></div>
-<div class=ct><button class="btn sm" onclick="G.lat=G.lat===false;save();R()">🔤 Latin: ${G.lat!==false?"Tampil":"Sembunyi"}</button></div>
-<div class=ro><button class=btn aria-label="Bait sebelumnya" onclick="bt(${i-1})" ${i?"":"disabled"}>⬅️</button><button class=btn onclick="S.hide^=1;R()">${S.hide?"👀 Buka":"🙈 Tutup separuh"}</button><button class=btn aria-label="Bait berikutnya" onclick="bt(${i+1})" ${i<99?"":"disabled"}>➡️</button></div>
-<button class="btn ${P.hafal[i]?"g2":"y"}" onclick="hafal(${i})">${P.hafal[i]?"✅ Sudah hafal":"Aku sudah hafal! 🎉"}</button></div>`};
-const Qh=()=>{const nw=Object.keys(P.wrong).length;return `<div class=w><h2>${ico("qh","hi")} Kuis</h2><p class=mu>Latih hafalanmu dan kumpulkan bintang.</p>
-<h3>Kuis per level</h3><div class=g2c>${L.map((n,l)=>{const o=open_(l),s=P.stars[l]||0;return `<button class=lq style="--c:${hue(l)}" ${o?`onclick="qz(${l})"`:"disabled"}><b>${o?B[l]:"🔒"}</b><span>Level ${l+1}</span><small>${"⭐".repeat(s)}${"☆".repeat(3-s)}</small></button>`}).join("")}</div>
-<h3>Tantangan</h3><button class=btn onclick="qz(-1)">🎓 Ujian Akhir · 10 soal</button>
-<button class=btn ${nw?"":"disabled"} onclick="qz(-2)">🔁 Latih bait yang sering salah (${nw})</button></div>`};
-const Z=()=>{const q=S.q;if(q.k>=q.n)return Zr();const c=q.Q[q.k],d=D[c.i];
+<div class=steps><span>1 📖 Baca</span><span>2 ✅ Hafal</span><span>3 ⭐ Kuis</span></div>
+<div class=card2 style="--c:${hue(l)}"><div class=row2><b>Hafalan level ini</b><span>${h}/10 bait</span></div><div class=dots>${[...Array(10).keys()].map(k=>`<i class="${P.hafal[l*10+k]?"on":""}"></i>`).join("")}</div></div>
+<details class=fk style="--c:${hue(l)}"><summary>💡 Tahukah kamu?</summary><p>${FK[l]}</p></details><details class=fk style="--c:${hue(l)}"><summary>🌟 Akhlak yang bisa dicontoh</summary><p>${AK[l]}</p></details>
+${D.slice(l*10,l*10+10).map((d,k)=>{const i=l*10+k;return `<button class=row onclick="bt(${i})"><span class=n>${i+1}</span><span class=ar2 lang=ar>${d[0]}</span><span>${P.hafal[i]?"✅":"⚪"}</span></button>`}).join("")}
+<button class="btn y big" ${h<MIN?"disabled":""} onclick="qz(${l})">⭐ Main kuis level ini</button>${h<MIN?`<p class="mu ct">Hafalkan ${MIN-h} bait lagi untuk membuka kuis 🔓</p>`:`<p class="mu ct">Kuis hanya berisi bait yang sudah kamu hafal.</p>`}</div>`};
+const Bt=()=>{const i=S.i,d=D[i],l=i/10|0,m=S.hide,k=(n,t)=>`<button class="pk ${m>=n?"hid":""}" onclick="this.classList.toggle('hid')">${t}</button>`;
+return `<div class=w><button class=bk onclick="lvl(${l})">← Level ${l+1}</button>
+<div class=card style="border-color:${hue(l)}"><div class=no>${B[l]} Bait ${i+1} dari 100</div><div class=ar lang=ar>${k(2,d[0])}<br>${k(1,d[1])}</div>${G.lat!==false?`<div class=lt>${k(2,LT[i][0])}<br>${k(1,LT[i][1])}</div>`:""}<div class=tr>${d[2]}</div></div>
+<div class=seg role=group aria-label="Latihan menghafal">${["👀 Lihat","🙈 Tutup sebagian","🫣 Tutup semua"].map((t,n)=>`<button class="${m==n?"on":""}" onclick="S.hide=${n};R()">${t}</button>`).join("")}</div><p class="mu ct hint">Ketuk bagian yang buram untuk mengintip.</p>
+<div class=ro><button class=btn aria-label="Bait sebelumnya" onclick="bt(${i-1})" ${i?"":"disabled"}>⬅️ Sebelumnya</button><button class=btn aria-label="Bait berikutnya" onclick="bt(${i+1})" ${i<99?"":"disabled"}>Berikutnya ➡️</button></div>
+<button class="btn big ${P.hafal[i]?"g2":"y"}" onclick="hafal(${i})">${P.hafal[i]?"✅ Sudah hafal":"Aku sudah hafal! 🎉"}</button>
+<div class=ct><button class="btn sm" onclick="G.lat=G.lat===false;save();R()">🔤 Tulisan Latin: ${G.lat!==false?"Tampil":"Sembunyi"}</button></div></div>`};
+const Qh=()=>{const N=hf(),ws=Object.keys(P.wrong).filter(i=>P.hafal[i]).length;return `<div class=w><h2>${ico("qh","hi")} Kuis</h2><p class=mu>Soal diambil dari bait yang sudah kamu hafal 🐪</p>
+${N<MIN?`<div class=go><div class=ge>🐪</div><h2>Hafalkan dulu, yuk!</h2><p>Tandai minimal ${MIN} bait “sudah hafal” supaya kuis bisa dimulai.</p><button class="btn y big" onclick="go('learn')">Ke peta belajar ➜</button></div>`:`<div class=card2><div class=row2><b>Bait yang dihafal</b><span>${N} bait</span></div></div>`}
+<h3>Kuis per level</h3><div class=g2c>${L.map((n,l)=>{const o=open_(l),s=P.stars[l]||0,h=hl(l).length;return `<button class="lq ${o?"":"lk"}" style="--c:${hue(l)}" onclick="${!o?"toast('Level ini masih terkunci 🔒')":h<MIN?`toast('Hafalkan ${MIN} bait di level ini dulu ya 📖');lvl(${l})`:`qz(${l})`}"><b>${o?B[l]:"🔒"}</b><span>Level ${l+1}</span><small>📖 ${h}/10 · ${"⭐".repeat(s)}${"☆".repeat(3-s)}</small></button>`}).join("")}</div>
+<h3>Tantangan</h3><button class=btn ${N>=5?"":"disabled"} onclick="qz(-1)">🎓 Ujian hafalan · ${Math.min(10,Math.max(N,5))} soal${N>=5?"":" (hafal 5 bait dulu)"}</button>
+<button class=btn ${ws?"":"disabled"} onclick="qz(-2)">🔁 Latih bait yang sering salah (${ws})</button></div>`};
+const Z=()=>{const q=S.q;if(q.k>=q.n)return Zr();const c=q.Q[q.k],d=D[c.i],x=c.t?0:1,ok=["Hebat! 🎉","Pintar sekali! 🌟","Mantap! 👏"][q.k%3],zz=D[c.z];
 return `<div class=w><button class=bk onclick="${q.l>=0?`lvl(${q.l})`:"go('qh')"}">← Keluar kuis</button><div class=mu>Soal ${q.k+1} dari ${q.n}</div><div class=bar><i style="width:${q.k*100/q.n}%"></i></div>
-<div class=card><div class=no>${["Lengkapi bait ini:","Bait manakah yang artinya:","Bait apa yang datang setelah ini?"][c.t]}</div>${c.t==1?`<div class=tr style="border:0;margin:0;padding:0">${d[2]}</div>`:`<div class=ar lang=ar>${d[0]}<br>${c.t==2?d[1]:"…"}</div>`}</div>
-${c.opts.map(j=>{const ok=j==c.z,cl=q.a==null?"":ok?"ok":q.a==j?"no2":"";return `<button class="opt ${cl}" ${q.a==null?`onclick="ans(${j})"`:"disabled"}><span class=ar2 lang=ar style="display:block">${D[j][c.t?0:1]}</span></button>`}).join("")}
-${q.a!=null?`<div class="fb ${q.a==c.z?"pop":""}"><div class=mc>${q.a==c.z?"🐪✨":"🐪💭"}</div>${q.a==c.z?"Hebat! 🎉":"Belum tepat, ayo coba lagi! Jawaban benar berwarna hijau."}</div><button class="btn y" onclick="nx()">Lanjut ➡️</button>`:""}</div>`};
-const Zr=()=>{const q=S.q,l=q.l;return `<div class="w ct"><div class=big>${q.s||q.sc>=q.n*.8?"🎉":"💪"}</div><h2>Skor ${q.sc} dari ${q.n}</h2>${l>=0?`<div class=stars>${"⭐".repeat(q.s)}${"☆".repeat(3-q.s)}</div>`:""}<p>+${q.gain} 🌴 kurma</p>
-${q.s&&l<9?`<p>Level ${l+2} terbuka! 🔓</p>`:""}${q.nw>0?`<p class=gift>🎁 Hadiah baru terbuka! Lihat di tab Hadiah</p>`:""}${q.s||l<0?"":"<p>Butuh minimal 3 jawaban benar untuk 1 bintang. Baca lagi baitnya, yuk!</p>"}
+<div class=card><div class=no>${["Lengkapi bait ini:","Bait manakah yang artinya:","Bait apa yang datang setelah ini?"][c.t]}</div>${c.t==1?`<div class=tr>${d[2]}</div>`:`<div class=ar lang=ar>${d[0]}<br>${c.t==2?d[1]:"…"}</div>${G.lat!==false?`<div class=lt>${LT[c.i][0]}<br>${c.t==2?LT[c.i][1]:""}</div>`:""}`}</div>
+${c.opts.map(j=>{const o=j==c.z,cl=q.a==null?"":o?"ok":q.a==j?"no2":"";return `<button class="opt ${cl}" ${q.a==null?`onclick="ans(${j})"`:"disabled"}><span class=ar2 lang=ar style="display:block">${D[j][x]}</span>${G.lat!==false?`<span class=lt2>${LT[j][x]}</span>`:""}</button>`}).join("")}
+${q.a!=null?`<div class="fb ${q.a==c.z?"pop":""}"><div class=mc>${q.a==c.z?"🐪✨":"🐪💭"}</div>${q.a==c.z?ok:"Belum tepat, tidak apa-apa! Jawaban benar berwarna hijau."}</div>${q.a==c.z?"":`<div class=fk><b>Bait yang benar:</b><div class=ar2 lang=ar style="display:block">${zz[0]}<br>${zz[1]}</div><p>${zz[2]}</p></div>`}<button class="btn y big" onclick="nx()">Lanjut ➡️</button>`:""}</div>`};
+const Zr=()=>{const q=S.q,l=q.l,ms=[...new Set(q.miss)];return `<div class="w ct"><div class=big>${q.s||q.sc>=q.n*.8?"🎉":"💪"}</div><h2>Skor ${q.sc} dari ${q.n}</h2>${l>=0?`<div class=stars>${"⭐".repeat(q.s)}${"☆".repeat(3-q.s)}</div>`:""}<p>+${q.gain} 🌴 kurma</p>
+${q.s&&l<9&&!open_(l+1)?"":q.s&&l<9?`<p>Level ${l+2} terbuka! 🔓</p>`:""}${q.nw>0?`<p class=gift>🎁 Hadiah baru terbuka! Lihat di tab Hadiah</p>`:""}
+${l>=0&&q.sa>q.s?`<p class=gift>Nilaimu bagus! Hafalkan lebih banyak bait di level ini supaya dapat lebih banyak ⭐</p>`:l>=0&&!q.s?`<p>Butuh minimal ${Math.ceil(q.n*.6)} jawaban benar untuk 1 bintang. Baca lagi baitnya, yuk!</p>`:""}
+${ms.length?`<p class=mu>Yuk ulangi bait ini:</p><div class=chs>${ms.map(i=>`<button class=btn onclick="bt(${i})">Bait ${i+1}</button>`).join("")}</div>`:""}
 <button class="btn y" onclick="qz(${l})">🔁 Ulangi kuis</button>${l>=0?`<button class=btn onclick="lvl(${l})">📖 Belajar lagi</button>`:""}<button class=btn onclick="go('qh')">🎯 Menu kuis</button><button class=btn onclick="go('home')">🏠 Beranda</button></div>`};
 const Rw=()=>{const done=L.every((_,l)=>P.stars[l]);return `<div class=w><h2>${ico("rw","hi")} Hadiahku</h2><p class=mu>🌴 ${P.coins} kurma · ⭐ ${ts()}/30 bintang · 📖 ${hf()}/100 bait hafal</p>
 <button class="btn y" ${done?"":"disabled"} onclick="go('ce')">📜 Sertifikat${done?"":" (selesaikan semua level)"}</button>
@@ -282,34 +331,37 @@ const Pf=()=>`<div class="w nf"><h2>${ico("pf","hi")} Profil & Pengaturan</h2>
 ${Object.keys(G.pr).length>1?`<button class=btn onclick="dlp()">${S.cf2?"⚠️ Yakin? Ketuk lagi untuk menghapus profil":"❌ Hapus profil ini"}</button>`:""}<div class=ft>Urjuzah Mi’iyyah Anak · Versi ${VER}</div></div>`;
 const Foot=()=>`<footer class=cr><div>Crafted with <span class=hrt aria-label="cinta">♥</span> by <a href="https://kurniapedia.my.id" target="_blank" rel="noopener"><b>Kurniapedia</b></a> 2026</div><div><a href="mailto:admin@kurniapedia.my.id">admin@kurniapedia.my.id</a></div></footer>`;
 function R(){$.innerHTML={home:H,learn:Lg,lv:V,bt:Bt,qh:Qh,qz:Z,rw:Rw,ce:Ce,pf:Pf}[S.v]()+(S.v=="pf"?Foot():"")+Nav()}
-function go(v){S.v=v;S.cf=S.cf2=0;R();scrollTo(0,0)}
+function go(v){S.v=v;S.cf=S.cf2=0;R();scrollTo(0,0);if(v=="learn")setTimeout(()=>{const e=document.getElementById("cur");e&&e.scrollIntoView({block:"center"})},60)}
+function sn(){const v=document.getElementById("nm").value.trim();if(v){P.name=v;save();R()}}
 function lvl(l){S.lv=l;go("lv")}
 function bt(i){S.i=i;P.last=i;save();go("bt")}
 function tgh(){document.querySelectorAll(".h2").forEach(e=>e.classList.toggle("hid"))}
-function hafal(i){if(P.hafal[i])delete P.hafal[i];else{P.hafal[i]=1;if(!P.paid[i]){P.paid[i]=1;P.coins+=2}}save();R()}
+function hafal(i){const l=i/10|0,b=hl(l).length;let m="";if(P.hafal[i])delete P.hafal[i];else{P.hafal[i]=1;if(!P.paid[i]){P.paid[i]=1;P.coins+=2;m="🎉 Hebat! +2 🌴 "}if(b+1==MIN)m+="🔓 Kuis level ini terbuka!"}save();R();if(m)toast(m.trim())}
 function addPf(){const v=document.getElementById("np2").value.trim();if(!v)return;const id="p"+Date.now();G.pr[id]=fx({name:v});G.cur=id;P=G.pr[id];save();R()}
 function swPf(id){G.cur=id;P=G.pr[id];S.cf=S.cf2=0;save();R()}
 function rst(){if(!S.cf){S.cf=1;return R()}Object.assign(P,fx({name:P.name}));S.cf=0;save();R()}
 function dlp(){if(!S.cf2){S.cf2=1;return R()}delete G.pr[G.cur];G.cur=Object.keys(G.pr)[0];P=G.pr[G.cur];S.cf2=0;save();R()}
 function th(t){G.theme=t;if(t)document.documentElement.dataset.theme=t;else delete document.documentElement.dataset.theme;save();R()}
 function qz(l){
- const pool=l>=0?[...Array(10).keys()].map(k=>l*10+k):l==-1?[...Array(100).keys()].filter(i=>open_(i/10|0)):Object.keys(P.wrong).map(Number);
- const ids=sh(pool).slice(0,l==-1?10:5);
- const Q=ids.map((i,k)=>{const t=k%3==2&&i<99?2:k%2,x=t?0:1,z=t==2?i+1:i;
-  const oth=sh(D.map((_,j)=>j).filter(j=>j!=z&&D[j][x]!=D[z][x])).slice(0,2);
-  return {t,i,z,opts:sh([z,...oth])}});
- S.q={l,Q,n:Q.length,k:0,sc:0,a:null,before:RW.filter(r=>r.ok()).length};go("qz");
-}
+  const H=hs(),pool=l>=0?hl(l):l==-1?H:Object.keys(P.wrong).map(Number).filter(i=>P.hafal[i]);
+  if(pool.length<(l>=0?MIN:l==-1?5:1)){toast("Hafalkan beberapa bait dulu ya 📖");return go(l>=0?"lv":"qh")}
+  if(l>=0)S.lv=l;
+  const ids=sh(pool).slice(0,l==-1?10:5);
+  const Q=ids.map((i,k)=>{const t=k%3==2&&i<99&&P.hafal[i+1]?2:k%2,x=t?0:1,z=t==2?i+1:i,used=[D[z][x]],oth=[];
+   for(const j of [...sh(H),...sh(D.map((_,j)=>j).filter(j=>(j/10|0)==(i/10|0))),...sh(D.map((_,j)=>j))]){if(oth.length>=2)break;if(j==z||(j==i&&t==2)||used.includes(D[j][x]))continue;used.push(D[j][x]);oth.push(j)}
+   return {t,i,z,opts:sh([z,...oth])}});
+  S.q={l,Q,n:Q.length,k:0,sc:0,a:null,miss:[],before:RW.filter(r=>r.ok()).length};go("qz");
+ }
 function ans(j){const q=S.q,c=q.Q[q.k];q.a=j;
- if(j==c.z){q.sc++;if(P.wrong[c.i]){P.wrong[c.i]--;if(!P.wrong[c.i])delete P.wrong[c.i]}}else P.wrong[c.i]=(P.wrong[c.i]||0)+1;
- save();R()}
+  if(j==c.z){q.sc++;if(P.wrong[c.i]){P.wrong[c.i]--;if(!P.wrong[c.i])delete P.wrong[c.i]}}else{P.wrong[c.i]=(P.wrong[c.i]||0)+1;q.miss.push(c.z)}
+  save();R()}
 function nx(){const q=S.q;q.k++;q.a=null;
- if(q.k>=q.n&&!q.done){q.done=1;
-  if(q.l>=0){const r=q.sc/q.n,s=r==1?3:r>=.8?2:r>=.6?1:0;q.s=s;P.stars[q.l]=Math.max(P.stars[q.l]||0,s);q.gain=q.sc*3+(s==3?5:0)}
-  else{q.s=0;q.gain=q.sc*2}
-  P.coins+=q.gain;save();
-  q.nw=RW.filter(r=>r.ok()).length-q.before}
- R();scrollTo(0,0)}
+  if(q.k>=q.n&&!q.done){q.done=1;
+   if(q.l>=0){const r=q.sc/q.n,a=r==1?3:r>=.8?2:r>=.6?1:0,s=Math.min(a,cov(hl(q.l).length));q.sa=a;q.s=s;P.stars[q.l]=Math.max(P.stars[q.l]||0,s);q.gain=q.sc*3+(s==3?5:0)}
+   else{q.s=0;q.gain=q.sc*2}
+   P.coins+=q.gain;save();
+   q.nw=RW.filter(r=>r.ok()).length-q.before}
+  R();scrollTo(0,0)}
 R();
 if("serviceWorker"in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("sw.js").catch(()=>{});
 </script></body></html>
